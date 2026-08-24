@@ -1,0 +1,49 @@
+<Window x:Class="AmlaakArab.UI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="املاک عرب - مدیریت فایلینگ ملک" Height="700" Width="1200"
+        WindowStartupLocation="CenterScreen"
+        FlowDirection="RightToLeft"
+        Background="#F5F5F5">
+    
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Background="#0056B3" Padding="15">
+            <TextBlock Text="املاک عرب" FontSize="28" Foreground="White" FontWeight="Bold"/>
+            <TextBlock Text="سیستم مدیریت فایلینگ ملک‌های مسکونی و تجاری" FontSize="13" Foreground="#E0E0E0" Margin="0,5,0,0"/>
+        </StackPanel>
+
+        <Grid Grid.Row="1" Padding="20">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="200"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Grid.Column="0" Background="White" Margin="0,0,15,0" VerticalAlignment="Top">
+                <Button Content="📊 داشبورد" Padding="15,12" Margin="0,5" Background="#0056B3" Foreground="White" FontSize="13"/>
+                <Button Content="➕ فایل جدید" Padding="15,12" Margin="0,5" Background="#28A745" Foreground="White" FontSize="13"/>
+                <Button Content="📋 مشاهده فایل‌ها" Padding="15,12" Margin="0,5" Background="#007BFF" Foreground="White" FontSize="13"/>
+                <Button Content="🔍 جستجو" Padding="15,12" Margin="0,5" Background="#FFC107" Foreground="Black" FontSize="13"/>
+                <Button Content="📈 گزارش‌ها" Padding="15,12" Margin="0,5" Background="#17A2B8" Foreground="White" FontSize="13"/>
+                <Button Content="💾 Backup" Padding="15,12" Margin="0,5" Background="#6C757D" Foreground="White" FontSize="13"/>
+                <Button Content="⚙️ تنظیمات" Padding="15,12" Margin="0,5" Background="#495057" Foreground="White" FontSize="13"/>
+            </StackPanel>
+
+            <StackPanel Grid.Column="1" Background="White" Padding="20" VerticalAlignment="Center" HorizontalAlignment="Center">
+                <TextBlock Text="خوش‌آمدید به سیستم مدیریت فایلینگ" FontSize="24" TextAlignment="Right" FontWeight="Bold" Foreground="#333" Margin="0,0,0,20"/>
+                <TextBlock Text="برای شروع یک گزینه از منوی سمت چپ انتخاب کنید" FontSize="14" TextAlignment="Right" Foreground="#666" Margin="0,0,0,40"/>
+                
+                <TextBlock Text="ویژگی‌های برنامه:" FontSize="14" FontWeight="Bold" Foreground="#0056B3" Margin="0,0,0,10"/>
+                <TextBlock Text="✓ ثبت و مدیریت فایل‌های ملک" FontSize="12" TextAlignment="Right" Margin="0,5"/>
+                <TextBlock Text="✓ جستجو و فیلتر پیشرفته" FontSize="12" TextAlignment="Right" Margin="0,5"/>
+                <TextBlock Text="✓ گزارش‌های تفصیلی" FontSize="12" TextAlignment="Right" Margin="0,5"/>
+                <TextBlock Text="✓ مدیریت اطلاعات مستاجران و صاحب‌خانه‌ها" FontSize="12" TextAlignment="Right" Margin="0,5"/>
+                <TextBlock Text="✓ Backup خودکار داده‌ها" FontSize="12" TextAlignment="Right" Margin="0,5"/>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Window>

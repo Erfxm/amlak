@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <connectionStrings>
+    <add name="DefaultConnection" 
+         connectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\AmlaakArab.mdf;Integrated Security=true;" 
+         providerName="System.Data.SqlClient" />
+  </connectionStrings>
+
+  <appSettings>
+    <add key="ApplicationName" value="AmlaakArab" />
+    <add key="ApplicationVersion" value="1.0.0" />
+    <add key="DatabaseName" value="AmlaakArab" />
+    <add key="EnableBackup" value="true" />
+    <add key="BackupInterval" value="24" />
+    <add key="BackupPath" value=".\Backups\" />
+    <add key="MaxFileSize" value="52428800" />
+    <add key="SupportedFormats" value=".pdf,.jpg,.png,.doc,.docx" />
+  </appSettings>
+
+  <startup>
+    <supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.7.2" />
+  </startup>
+</configuration>
